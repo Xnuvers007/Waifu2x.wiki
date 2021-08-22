@@ -14,4 +14,4 @@ semoga membantu
 
 sekian dan terimakasih
 
-<img src="https://c.tenor.com/JbD2EiAXsYkAAAAM/thank-you.gif" \>
+![Gif](https://c.tenor.com/JbD2EiAXsYkAAAAM/thank-you.gif "Arigatou")
